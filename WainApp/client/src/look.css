@@ -1,0 +1,36 @@
+/* shared look for Reset Password and Host page (same style as Chat with Host) */
+.look-card {
+  background: #fff; border-radius: 16px; padding: 14px 16px; margin-bottom: 12px;
+}
+.look-head, .look-info { display: flex; align-items: center; gap: 14px; }
+.look-head strong, .look-info strong { display: block; font-size: 1.05rem; color: #1b1b1b; }
+.look-head small, .look-info small { display: block; color: #777; font-size: 0.85rem; }
+
+.look-avatar {
+  width: 62px; height: 62px; border-radius: 50%; flex-shrink: 0;
+  background: #e7d4a8; color: var(--wain-green);
+  display: flex; align-items: center; justify-content: center; font-size: 1.4rem; font-weight: 700;
+}
+
+.look-chips { display: flex; flex-wrap: wrap; gap: 10px; margin: 4px 0 14px; }
+.look-chip {
+  background: #efe0bd; color: #2b2b2b; border-radius: 22px; padding: 9px 18px; font-size: 0.9rem;
+}
+
+.look-bubble {
+  background: #fff; border-radius: 6px 18px 18px 18px; padding: 14px 16px; margin-bottom: 14px;
+  max-width: 85%; color: #222; font-size: 0.97rem; line-height: 1.45;
+}
+
+.look-row {
+  display: flex; justify-content: space-between; align-items: center; gap: 12px;
+  background: #fff; border-radius: 14px; padding: 13px 16px; margin-bottom: 10px; cursor: pointer;
+}
+.look-row strong { color: #1b1b1b; }
+.look-row small { display: block; color: #777; }
+
+.look-booking small { color: #777; font-size: 0.8rem; }
+.look-booking .look-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+
+.look-form label { display: block; font-size: 0.85rem; color: #555; margin: 12px 0 4px; }
+.look-form label:first-child { margin-top: 0; }
